@@ -22,6 +22,13 @@ $ pprint test_map
 map test_map = {
     'hello': 'world'
 }
+$
+$ ref test_ref=test_map
+$ pprint test_ref
+ref test_ref = 'test_map'
+map test_map = {
+    'hello': 'world'
+}
 ```
 
 ### Array

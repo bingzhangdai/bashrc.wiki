@@ -50,7 +50,7 @@ map test_map = {
 ```
 
 ## str
-### str::join
+* str::join
 
 用法：`str::join [-d|--delimiter DELI] [-o|--output VAR] string...`
 
@@ -71,9 +71,27 @@ hello, world
 case 3
 hello, world, !
 ```
-### str.to_upper & str.to_lower
 
 ## arr
-
+```bash
+$ arr test_arr
+$ arr.add test_arr 'hello'
+$ arr.add test_arr 'world'
+$ pprint test_arr
+$ arr.length test_arr 
+$ arr.contains 'hello'
+$ arr.contains test_arr 'hello'
+$ echo $?
+0
+$ arr.contains test_arr '!'
+$ echo $?
+1
+```
+```
+arr test_arr = { 'hello', 'world' }
+2
+0
+1
+```
 
 ## map

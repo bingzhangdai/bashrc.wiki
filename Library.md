@@ -73,6 +73,9 @@ hello, world, !
 ```
 
 ## arr
+
+`arr.contains`，`arr.add`，`arr.length`
+
 ```bash
 $ arr test_arr
 $ arr.add test_arr 'hello'
@@ -95,6 +98,8 @@ contains !: 1
 ```
 
 ## map
+
+`map.contains_key`
 
 ```bash
 $ map test_map

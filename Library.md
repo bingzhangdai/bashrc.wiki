@@ -1,4 +1,6 @@
-## Variable
+一些常用的基础库函数。
+
+# Variable
 
 Bash 一共有6种变量
 1. int，整型，`alias int='declare -i'`
@@ -46,6 +48,32 @@ map test_map = {
     'hello': 'world'
 }
 ```
-### String
-### Array
-### Map
+
+## str
+### str::join
+
+用法：`str::join [-d|--delimiter DELI] [-o|--output VAR] string...`
+
+```bash
+$ echo case 1
+$ str::join 'hello' 'world'
+$ echo case 2
+$ str::join -d ', ' 'hello' 'world'
+$ echo case 3                          
+$ str::join -d ', ' -o var 'hello' 'world' '!'
+$ echo $var
+```
+```
+case 1
+hello world
+case 2
+hello, world                     
+case 3
+hello, world, !
+```
+### str.to_upper & str.to_lower
+
+## arr
+
+
+## map

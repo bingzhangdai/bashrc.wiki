@@ -8,28 +8,42 @@ Bash 一共有6种变量
 5. arr，indexed array，数组，`alias arr='declare -a'`
 6. map，associative array，`alias map='declare -A'`
 
-`decltype`可以拿到变量的类型，`pprint`类似于 Python 的 pretty-print。
+`decltype`可以拿到变量的类型
 ```bash
 $ decltype BASH_SOURCE 
+```
+```bash
 arr
-$
+```
+`pprint`类似于 Python 的 pretty-print。
+```bash
 $ pprint BASH_SOURCE
+```
+```bash
 arr BASH_SOURCE = { '/Users/bidai/.bashrc.git/lib/var.lib.bash', '/Users/bidai/.bashrc.git/plugins/type.plugin.bash' }
-$
+```
+可以用`int`，`arr`，`map`等声明变量
+```bash
 $ map test_map
 $ test_map['hello']='world'
 $ pprint test_map
+```
+```bash
 map test_map = {
     'hello': 'world'
 }
-$
+```
+`ref`的例子
+```bash
 $ ref test_ref=test_map
 $ pprint test_ref
+```
+```bash
 ref test_ref = 'test_map'
 map test_map = {
     'hello': 'world'
 }
 ```
-
+### String
 ### Array
 ### Map

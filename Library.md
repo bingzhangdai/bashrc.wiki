@@ -1,4 +1,4 @@
-一些常用的基础库函数。
+一些常用的函数片段，在写一些bashrc脚本的时候会非常方便。
 
 # Variable
 
@@ -95,3 +95,22 @@ contains !: 1
 ```
 
 ## map
+
+```bash
+$ map test_map
+$ test_map[hello]=world
+$ pprint test_map 
+$ 
+$ map.contains_key test_map hello
+$ echo contains_key hello: $?
+$ 
+$ map.contains_key test_map world
+$ echo contains_key world: $?
+```
+```
+map test_map = {
+    'hello': 'world'
+}
+contains_key hello: 0
+contains_key world: 1
+```

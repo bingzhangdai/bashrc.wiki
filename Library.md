@@ -12,14 +12,14 @@ Bash 一共有6种变量
 ```bash
 $ decltype BASH_SOURCE 
 ```
-```bash
+```
 arr
 ```
 `pprint`类似于 Python 的 pretty-print。
 ```bash
 $ pprint BASH_SOURCE
 ```
-```bash
+```
 arr BASH_SOURCE = { '/Users/bidai/.bashrc.git/lib/var.lib.bash', '/Users/bidai/.bashrc.git/plugins/type.plugin.bash' }
 ```
 可以用`int`，`arr`，`map`等声明变量
@@ -28,18 +28,18 @@ $ map test_map
 $ test_map['hello']='world'
 $ pprint test_map
 ```
-```bash
+```
 map test_map = {
     'hello': 'world'
 }
 ```
-`ref`的例子
+`ref`是一个别名，修改会影响原变量
 ```bash
 $ ref test_ref=test_map
 $ test_ref['bindai']='bingzhang'
 $ pprint test_ref
 ```
-```bash
+```
 ref test_ref = 'test_map'
 map test_map = {
     'bindai': 'bingzhang'

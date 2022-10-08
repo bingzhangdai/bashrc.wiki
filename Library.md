@@ -10,13 +10,15 @@ Bash 一共有6种变量
 
 `decltype`可以拿到变量的类型，`pprint`类似于 Python 的 pretty-print。
 ```bash
-bidai@C02GL0TRMD6T:~$ decltype BASH_SOURCE 
+$ decltype BASH_SOURCE 
 arr
-bidai@C02GL0TRMD6T:~$ pprint BASH_SOURCE
+$
+$ pprint BASH_SOURCE
 arr BASH_SOURCE = { '/Users/bidai/.bashrc.git/lib/var.lib.bash', '/Users/bidai/.bashrc.git/plugins/type.plugin.bash' }
-bidai@C02GL0TRMD6T:~$ map test_map
-bidai@C02GL0TRMD6T:~$ test_map['hello']='world'
-bidai@C02GL0TRMD6T:~$ pprint test_map
+$
+$ map test_map
+$ test_map['hello']='world'
+$ pprint test_map
 map test_map = {
     hello: 'world'
 }

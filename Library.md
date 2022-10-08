@@ -20,7 +20,7 @@ $ map test_map
 $ test_map['hello']='world'
 $ pprint test_map
 map test_map = {
-    hello: 'world'
+    'hello': 'world'
 }
 ```
 

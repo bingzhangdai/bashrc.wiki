@@ -36,11 +36,13 @@ map test_map = {
 `ref`的例子
 ```bash
 $ ref test_ref=test_map
+$ test_ref['bindai']='bingzhang'
 $ pprint test_ref
 ```
 ```bash
 ref test_ref = 'test_map'
 map test_map = {
+    'bindai': 'bingzhang'
     'hello': 'world'
 }
 ```

@@ -78,20 +78,20 @@ $ arr test_arr
 $ arr.add test_arr 'hello'
 $ arr.add test_arr 'world'
 $ pprint test_arr
-$ arr.length test_arr 
-$ arr.contains 'hello'
+$ 
+$ echo arr.length: $(arr.length test_arr)
+$ 
 $ arr.contains test_arr 'hello'
-$ echo $?
-0
+$ echo contains 'hello': $?
+$ 
 $ arr.contains test_arr '!'
-$ echo $?
-1
+$ echo contains '!': $?
 ```
 ```
 arr test_arr = { 'hello', 'world' }
-2
-0
-1
+arr.length: 2
+contains hello: 0
+contains !: 1
 ```
 
 ## map
